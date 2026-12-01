@@ -136,3 +136,6 @@ dmypy.json
 
 # Claude Code local settings
 .claude/
+
+# Local example, not published
+examples/gosub.spur
